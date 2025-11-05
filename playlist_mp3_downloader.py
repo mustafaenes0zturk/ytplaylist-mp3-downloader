@@ -8,7 +8,7 @@ from yt_dlp import YoutubeDL
 # python playlist_mp3_downloader.py
 
 #Playlist Linki:
-playlist_url = "https://www.youtube.com/playlist?list=PLg5nNBQ--0yDRay0JbyRoXdaY_NR7aKAo"
+playlist_url = " ............Playlist linki"
 
 # Kayıt klasörü
 save_path = "YouTubeMP3"
